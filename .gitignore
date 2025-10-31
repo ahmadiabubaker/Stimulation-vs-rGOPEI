@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Virtual environments
+.venv/
+.env/
+venv/
+
+# Jupyter and data
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Outputs
+*.xlsx
+*.xls
+*.xlsm
+*.png
+*.jpg
+*.jpeg
+mask/
+presentation/
+Statistic_graph/
+statistic_graph/
+exports/

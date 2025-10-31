@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use these scripts, please cite this software and the associated publication.
+title: "CD31 Vessel and DAPI Image Analysis Scripts"
+version: "v1.0.0"
+date-released: 2025-10-31
+authors:
+  - family-names: "REPLACE_FAMILY_NAME"
+    given-names: "REPLACE_GIVEN_NAMES"
+    orcid: "REPLACE_ORCID_IF_AVAILABLE"
+identifiers:
+  - type: url
+    value: "https://github.com/REPLACE_WITH_OWNER/REPO"
+repository-code: "https://github.com/REPLACE_WITH_OWNER/REPO"
+keywords:
+  - image analysis
+  - CD31
+  - DAPI
+  - microscopy
+  - statistics
+license: "NOASSERTION"
+preferred-citation:
+  type: software
+  title: "CD31 Vessel and DAPI Image Analysis Scripts"
+  authors:
+    - family-names: "REPLACE_FAMILY_NAME"
+      given-names: "REPLACE_GIVEN_NAMES"
+  year: 2025
+  version: "v1.0.0"
+  url: "https://github.com/REPLACE_WITH_OWNER/REPO"
